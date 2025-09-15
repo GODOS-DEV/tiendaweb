@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mi Sitio Web</title>
+
+  <link rel="stylesheet" href="css/estilo.css">
+
+</head>
+
+<body>
+
+  <!-- Encabezado -->
+
+  <header>
+
+    <h1>Bienvenido a Mi Sitio Web 🌐</h1>
+
+    <nav>
+
+      <ul>
+
+        <li><a href="#inicio">Inicio</a></li>
+
+        <li><a href="#acerca">Acerca</a></li>
+
+        <li><a href="#servicios">Servicios</a></li>
+
+        <li><a href="#contacto">Contacto</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+
+
+  <!-- Sección inicio -->
+
+  <section id="inicio" class="hero">
+
+    <h2>Un sitio moderno y llamativo ✨</h2>
+
+    <p>Diseñado con HTML, CSS y JavaScript</p>
+
+    <button onclick="mostrarAlerta()">¡Haz clic aquí!</button>
+
+  </section>
+
+
+
+  <!-- Sección acerca -->
+
+  <section id="acerca">
+
+    <h2>Acerca de Nosotros</h2>
+
+    <p>Somos un equipo apasionado por la tecnología y el diseño web.</p>
+
+  </section>
+
+
+
+  <!-- Sección servicios -->
+
+  <section id="servicios">
+
+    <h2>Nuestros Servicios</h2>
+
+    <div class="card-container">
+
+      <div class="card">💻 Desarrollo Web</div>
+
+      <div class="card">🎨 Diseño Gráfico</div>
+
+      <div class="card">📱 Apps Móviles</div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Sección contacto -->
+
+  <section id="contacto">
+
+    <h2>Contacto</h2>
+
+    <form onsubmit="enviarFormulario(event)">
+
+      <input type="text" placeholder="Tu nombre" required>
+
+      <input type="email" placeholder="Tu correo" required>
+
+      <textarea placeholder="Tu mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+
+    </form>
+
+  </section>
+
+
+
+  <footer>
+
+    <p>&copy; 2025 - Sitio Web de Sheynner Zavala</p>
+
+  </footer> 
+  <script src="js/funciones.js"></script>
+
+</body>
+
+</html>
